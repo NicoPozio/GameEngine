@@ -1,0 +1,25 @@
+# --- Build e binari (rigenerabili) ---
+/build/
+/bin/
+*.o
+*.obj
+*.a
+*.exe
+*.dll
+
+# --- CMake ---
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+
+# --- IDE / editor / OS ---
+/.vscode/
+/.vs/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Asset di terze parti (non ridistribuibili / pesanti) ---
+/assets/models/
+/assets/textures/

@@ -1,0 +1,39 @@
+{
+    "name": "Player Character",
+    "tag": "Player",
+    "mesh": {
+        "path": "assets/models/UAL1_Standard.glb",
+        "pivot_offset": [0.0, -0.9, 0.0]
+    },
+    "animator": {
+        "mapping": {
+            "idle": "Idle_Loop",
+            "walk": "Walk_Loop",
+            "crouch_idle": "Crouch_Idle_Pose",
+            "crouch_walk": "Crouch_Fwd_Loop",
+            "sprint": "Sprint_Loop",
+            "attack": "Sword_Attack",
+            "jump_start": "Jump_Start",
+            "jump_loop": "Jump_Loop",
+            "jump_land": "Jump_Land"
+        }
+    },
+    "velocity": true,
+    "collider": {
+        "half_extents": [0.3, 0.6, 0.3]
+    },
+    "gravity": {
+        "acceleration": -9.81
+    },
+    "transform": {
+        "position": [0.0, 30.0, 0.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]  
+    },
+    "camera": {
+        "is_first_person": false,
+        "orbit_distance": 8.0,
+        "fov": 60.0,
+        "target_offset": [0.0, 1.5, 0.0]
+    }
+}

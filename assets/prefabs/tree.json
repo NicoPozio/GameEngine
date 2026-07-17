@@ -1,0 +1,13 @@
+{
+    "name": "Tree1",
+    "mesh": "assets/models/vegetations/tree01.glb",
+    "texture": "assets/textures/vegetations/tree01.png",
+    "transform": {
+        "position": [5.0, 0.0, 5.0],
+        "rotation": [0.0, 0.0, 0.0],
+        "scale": [1.0, 1.0, 1.0]
+    },
+    "collider": {
+        "half_extents": [0.9, 1.0, 0.9]
+    }
+}
